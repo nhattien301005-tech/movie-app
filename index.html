@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie App</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<header class="header">
+<h2>🎬 Movie App</h2>
+<nav>
+<a href="MSV_ten_bt34.html">Bài 34</a>
+<a href="mota.html">Mô tả</a>
+</nav>
+
+<label>
+<input type="checkbox" id="darkMode">
+
+Dark Mode
+</label>
+
+</header>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+<h3>Tìm kiếm</h3>
+<input type="text" id="searchInput" placeholder="Nhập tên phim...">
+
+<h3>Thể loại</h3>
+<div id="genreFilter"></div>
+
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+
+<div class="movie-list">
+
+<!-- Movie Card -->
+<div class="card">
+<img src="images/movie1.jpg">
+<div class="card-body">
+<h4>Avengers</h4>
+<p>2019</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/movie2.jpg">
+<div class="card-body">
+<h4>Batman</h4>
+<p>2022</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/movie3.jpg">
+<div class="card-body">
+<h4>Spiderman</h4>
+<p>2021</p>
+</div>
+</div>
+
+<div class="card">
+<img src="images/movie4.jpg">
+<div class="card-body">
+<h4>Joker</h4>
+<p>2020</p>
+</div>
+</div>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="js/app.js"></script>
+<!-- MODAL -->
+<div id="movieModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close">&times;</span>
+
+<img id="modalImg">
+
+<h2 id="modalTitle"></h2>
+
+<p id="modalYear"></p>
+
+<p id="modalDesc"></p>
+
+<p id="modalDirector"></p>
+
+<p id="modalActor"></p>
+
+</div>
+
+</div>
+</body>
+</html>
